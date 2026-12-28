@@ -1,0 +1,4 @@
+interface:
+  display_name: "Kino by Paramam"
+  short_description: "Direct motion graphics, product ads and launch films"
+  default_prompt: "Use $kino to make a launch film from this brief. Show what changes through animated type, original artwork and sound."

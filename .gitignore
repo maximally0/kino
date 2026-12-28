@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.pre-skia-fix
+.DS_Store
+work/
