@@ -10,6 +10,8 @@
 
 A fictional running brand gives One a Friday deadline. Follow the blue cursor from the attached brief to the creative workspace, through approval and into a field of spinning app marks. The two cameras share one original stereo mix.
 
+Launching a product? [Have Paramam Works produce your launch films ↗](https://paramam.works/contact/?service=kino&utm_source=github&utm_medium=referral&utm_campaign=kino)
+
 ## Direct a film
 
 > $kino Make an 18-second launch film for our running brand. Open on the shoe. Fold the campaign poster into a launch brief, follow the cursor through approval and end on the Paramam One signature. Deliver widescreen and vertical edits with editable source.
